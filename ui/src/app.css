@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #12131a;
+  --color-surface: #1a1b22;
+  --color-elevated: #1e1f26;
+  --color-highest: #292931;
+  --color-surface-bright: #383941;
+  --color-surface-lowest: #0d0e15;
+
+  --color-border-subtle: #33343c;
+  --color-border-active: #444748;
+  --color-outline: #8e9192;
+
+  --color-text-primary: #e3e1ec;
+  --color-text-secondary: #c4c7c8;
+  --color-text-muted: #8e9192;
+  --color-surface-tint: #c6c6c7;
+
+  --color-accent-primary: #ffffff;
+  --color-accent-hover: #e2e2e2;
+  --color-accent-soft: #292931;
+  --color-accent-text: #2f3131;
+
+  --color-success: #22c55e;
+  --color-success-bg: rgba(34, 197, 94, 0.15);
+  --color-success-border: rgba(34, 197, 94, 0.3);
+
+  --color-warning: #f59e0b;
+  --color-warning-bg: rgba(245, 158, 11, 0.15);
+  --color-warning-border: rgba(245, 158, 11, 0.3);
+
+  --color-danger: #ffb4ab;
+  --color-danger-bg: rgba(255, 180, 171, 0.15);
+  --color-danger-border: rgba(255, 180, 171, 0.3);
+
+  --color-info: #38bdf8;
+  --color-info-bg: rgba(56, 189, 248, 0.15);
+  --color-info-border: rgba(56, 189, 248, 0.3);
+
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Epilogue', sans-serif;
+  --font-label: 'Public Sans', sans-serif;
+  --font-mono: monospace;
+
+  --radius-soft: 4px;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html, body {
+    @apply bg-canvas text-text-primary font-body text-[14px] leading-[20px] m-0 min-h-screen;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-[-0.01em];
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+}
